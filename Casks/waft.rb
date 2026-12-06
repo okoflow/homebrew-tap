@@ -1,6 +1,6 @@
 cask "waft" do
-  version "0.15.5"
-  sha256 "70ca7eaf5d6d5e3747d8e975871831049dff89a01b3c282bdceca990e81928fa"
+  version "1.0.0"
+  sha256 "c688228fd41f074a2ff9944d1a5cb99e6108fab35670ea773072ebd192723857"
 
   url "https://github.com/okoflow/waft/releases/download/v#{version}/Waft-#{version}.dmg"
   name "Waft"
